@@ -1,0 +1,32 @@
+{
+  "run_timestamp": "2026-08-30T21:09:05.632029+00:00",
+  "record_count": 200,
+  "total_amount_due": 325584.04,
+  "calls_placed": 41,
+  "calls_connected": 13,
+  "connect_rate": 0.3171,
+  "promises_captured": 8,
+  "promise_rate_among_connected_calls": 0.6154,
+  "total_promised_amount": 8430.57,
+  "action_counts": {
+    "NO_ACTION_OUTSIDE_CALLING_HOURS": 116,
+    "ESCALATE_TO_HUMAN_AGENT": 16,
+    "PLACE_CALL": 41,
+    "NO_ACTION_DO_NOT_CALL": 19,
+    "NO_ACTION_COOLDOWN": 8
+  },
+  "call_outcome_counts": {
+    "no_answer": 14,
+    "answered_callback_requested": 3,
+    "busy": 11,
+    "answered_promised": 8,
+    "invalid_number": 3,
+    "answered_refused": 2
+  },
+  "compliance_blocked_do_not_call": 19,
+  "compliance_blocked_outside_hours": 116,
+  "cooldown_blocked": 8,
+  "escalated_to_human": 16,
+  "processing_time_seconds": 0.0298,
+  "throughput_records_per_second": 6707.8
+}
